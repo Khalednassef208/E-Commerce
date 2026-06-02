@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Domain.Models.Exceptions
+{
+	public  sealed class BasketNotFoundException :NotFoundException
+	{
+
+
+		public BasketNotFoundException(string key):base($"basket with key {key} was not found!!")
+		{
+			
+		}
+	}
+}
